@@ -1,0 +1,27 @@
+export const brandConfig = {
+  name: 'ThriftWithIzzy',
+  slug: 'thriftwithizzy',
+  wordmark: { before: 'thrift', accent: 'withizzy', logoSrc: null as string | null },
+  orderPrefix: 'TWI',
+  storageNamespace: 'thriftwithizzy',
+  tagline: 'Good clothes. Second stories.',
+  seoTitle: 'thriftwithizzy — Pre-loved. Re-loved.',
+  seoDescription: 'Step inside thriftwithizzy. A virtual walk-in thrift store for pieces with another story to tell.',
+  googleFontsUrl: 'https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Instrument+Serif:ital@0;1&display=swap',
+  fonts: { display: "'Instrument Serif', Georgia, serif", sans: "'Instrument Sans', Arial, sans-serif" },
+  colors: { primary: '#003631', background: '#080B0A', accent: '#FFEDA8', text: '#E8EEE9', muted: '#A3B0A9' },
+  contact: {
+    whatsappNumber: '2347026125855',
+    whatsappMessage: "Hello ThriftWithIzzy, I'd like to make an enquiry about your collection.",
+    email: 'hello@thriftwithizzy.com',
+    instagramUrl: null as string | null,
+  },
+  copy: {
+    heroEyebrow: 'NOT NEW. NOT ORDINARY.', heroFirstLine: 'Good clothes.', heroEmphasis: 'Second', heroLastLine: 'stories.',
+    heroDescription: 'Pre-loved pieces with plenty of life left in them. Come in, take your time, find your next favourite.',
+    heroFootnote: 'A LITTLE LESS NEW. A LOT MORE YOU.', collectionTagline: 'PRE-LOVED. RE-LOVED.',
+    lookbookEyebrow: 'FOUND, NOT FOLLOWED.', lookbookFirstLine: 'Good clothes.', lookbookEmphasis: 'Better combinations.',
+    lookbookDescription: 'Three ways into the wardrobe. Considered combinations built from pieces already on the rail. Choose your sizes and take the edit home.',
+    lookbookSectionLabel: 'STYLE NOTES', buildFitSectionLabel: 'STYLE STUDIO', navigationWordmarkHint: 'wordmark',
+  },
+} as const;
